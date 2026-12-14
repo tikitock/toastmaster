@@ -1,10 +1,10 @@
 {
     "id": "toastmaster",
     "name": "Toastmaster",
-    "version": "1.2.2",
+    "version": "1.2.3",
     "minAppVersion": "1.0.0",
     "description": "Configurable duration and dismiss controls for toast notifications, so they don't disappear before you finish reading them.",
     "author": "Labtopia",
-    "fundingUrl": "https://ko-fi.com/labtopia",
+    "fundingUrl": "https://square.link/u/TN2BPwXp",
     "isDesktopOnly": false
 }
